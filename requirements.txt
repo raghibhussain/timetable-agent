@@ -1,0 +1,14 @@
+ortools
+pandas
+numpy
+scikit-learn
+pydantic>=2
+matplotlib
+openpyxl
+reportlab
+fastapi
+uvicorn
+streamlit
+python-dotenv
+pytest
+anthropic
